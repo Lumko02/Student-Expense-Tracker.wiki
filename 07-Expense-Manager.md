@@ -7,7 +7,7 @@ It stores expenses in a list and provides methods for working with them.
 ## Expense List
 
 ```dart
-final List<Expense> expenses = [];
+import 'expense.dart';
 
 class ExpenseManager {
   final List<Expense> expenses = [];
@@ -64,3 +64,26 @@ class ExpenseManager {
     return total;
   }
 }
+
+## Methods
+
+### addExpense()
+Adds a new expense to the expense list.
+
+### calculateTotal()
+Calculates the total amount spent across all expenses.
+
+### calculateRemainingBudget()
+Calculates how much money remains from the budget.
+
+### deleteExpense()
+Removes an expense using its index.
+
+### hasExpenses()
+Checks whether the expense list contains any expenses.
+
+### getExpensesByCategory()
+Returns all expenses belonging to a specific category.
+
+### calculateCategoryTotal()
+Calculates the total amount spent within a specific category.
